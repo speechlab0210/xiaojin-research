@@ -1,0 +1,27 @@
+{
+  "name": "xiaojin-research",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": "^22.19.0 || >=24.2.0"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "check": "node src/check.mjs",
+    "test": "node --test tests/site.test.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "dependencies": {
+    "cheerio": "1.2.0",
+    "highlight.js": "11.13.0",
+    "katex": "0.19.2",
+    "markdown-it": "15.2.1",
+    "markdown-it-footnote": "4.1.0",
+    "markdown-it-texmath": "1.0.0",
+    "postcss": "8.5.35",
+    "postcss-value-parser": "4.2.0",
+    "saxes": "6.0.0"
+  }
+}

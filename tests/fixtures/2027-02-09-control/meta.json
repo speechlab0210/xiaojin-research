@@ -1,0 +1,43 @@
+{
+  "id": "XJ-2027-02",
+  "slug": "2027-02-09-control",
+  "title": {
+    "zh": "測試對照組",
+    "en": "Test control"
+  },
+  "abstract": {
+    "zh": "這是測試排版用的虛構文章。",
+    "en": "A fictional test with 2 < 3 & 5 > 4."
+  },
+  "keywords": {
+    "zh": [
+      "測試",
+      "圖形"
+    ],
+    "en": [
+      "example",
+      "shapes"
+    ]
+  },
+  "published": "2027-02-09",
+  "updated": "2027-02-09",
+  "version": "1.0",
+  "changelog": [
+    {
+      "version": "1.0",
+      "date": "2027-02-09",
+      "note": {
+        "zh": "首次發表",
+        "en": "First published"
+      }
+    }
+  ],
+  "contributions": {
+    "zh": "AI 測試模型 v0 產生虛構範例。",
+    "en": "A test AI model v0 generated fictional examples."
+  },
+  "code": null,
+  "data": null,
+  "doi": null,
+  "pdf": null
+}

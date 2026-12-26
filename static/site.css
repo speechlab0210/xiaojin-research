@@ -1,0 +1,125 @@
+:root {
+  color-scheme: light dark;
+  --paper: #fbfaf6;
+  --ink: #172f35;
+  --muted: #536468;
+  --link: #086566;
+  --accent: #bd5222;
+  --rule: #cad4ce;
+  --wash: #eef2ed;
+  --sans: system-ui,-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --serif: Georgia,"Times New Roman","Noto Serif TC","Songti TC",var(--sans);
+  --mono: ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #102125;
+    --ink: #eef2e9;
+    --muted: #b4c6c4;
+    --link: #86d9c7;
+    --accent: #ffab77;
+    --rule: #3b5356;
+    --wash: #192f33;
+  }
+}
+* { box-sizing: border-box }
+body { margin: 0; min-height: 100svh; display: flex; flex-direction: column; background: var(--paper);
+  color: var(--ink); font: 1.08rem/1.82 var(--sans); overflow-wrap: anywhere }
+:lang(en) .prose, html[lang=en] .abstract { font: 1.19rem/1.72 var(--serif) }
+.wrap, .column { width: min(calc(100% - 3rem), 65rem); margin-inline: auto }
+.column { max-width: 44rem; padding-top: clamp(2rem, 6vw, 4.75rem) }
+main { flex: 1; padding-bottom: 5rem }
+a { color: var(--link); text-underline-offset: .2em; text-decoration-thickness: .075em }
+a:hover, a:focus-visible { color: var(--accent) }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: .22rem }
+.mast, .mast nav, .brand, footer, .dates, .copybar { display: flex; align-items: center; flex-wrap: wrap; gap: 1.25rem }
+.mast, footer { font-size: .94rem; padding-block: 1.45rem; gap: 1rem; border-bottom: 1px solid var(--rule) }
+.mast { justify-content: space-between }
+.mast a, footer a, .editions h2 a, .entries a { text-decoration: none }
+.mast a:hover, footer a:hover, .entries a:hover { text-decoration: underline }
+.brand { font-weight: 700; color: var(--ink); font-size: 1.08rem; gap: .7rem }
+.switch { border-inline-start: 1px solid var(--rule); padding-left: 1.25rem }
+footer { color: var(--muted); font-size: .86rem; border-top: 1px solid var(--rule); border-bottom: 0 }
+footer span:first-child { margin-right: auto }
+h1, h2, h3 { margin: 1.8em 0 .6em; line-height: 1.35; text-wrap: balance; scroll-margin-top: 2rem;
+  font-family: var(--sans); letter-spacing: -.02em }
+h1 { margin-top: 0; font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.2 }
+h1:lang(en), .entries h3:lang(en) { font-family: var(--serif) }
+h2 { font-size: 1.55rem }
+h3 { font-size: 1.26rem }
+p, ol, ul { margin: .7em 0 1.12em }
+ol, ul { padding-left: 1.5em }
+li + li { margin-top: .45em }
+li::marker { color: var(--link) }
+.hero, .editions { display: grid; align-items: center; gap: 3.5rem }
+.hero { grid-template-columns: 1.32fr 1fr; padding: clamp(3rem, 7vw, 5.8rem) 0 }
+.hero h1 { font-size: clamp(2.4rem, 5.4vw, 4.15rem); letter-spacing: .02em; margin: 0 }
+.hero h1 span { display: block; font: 500 clamp(1.65rem, 3.65vw, 2.85rem)/1.2 var(--serif);
+  color: var(--link); letter-spacing: -.03em; margin-top: .24em }
+.hero p { color: var(--muted); margin: 1.55rem 0 0; line-height: 1.65 }
+.plot { width: 100%; color: var(--link) }
+.editions { grid-template-columns: 1fr 1fr; align-items: start }
+.editions section { border-top: 2px solid var(--link) }
+.editions h2 { margin: 0; font-size: 1.35rem }
+.editions h2 a { display: flex; justify-content: space-between; padding: 1.15rem 0 .5rem }
+.editions h2 span { font: 1.6rem/1 var(--sans); color: var(--accent) }
+.empty { margin-top: .45rem; color: var(--muted) }
+.entries, .toc ol, .changes { list-style: none; padding: 0 }
+.entries li, .changes li { border-top: 1px solid var(--rule); padding-block: 1rem }
+.entries h3 { margin-top: .35rem; margin-bottom: 0 }
+.eyebrow, .dates, .changes time { font: .9rem/1.6 var(--mono); color: var(--muted); gap: .3rem 1rem }
+.eyebrow { color: var(--link) }
+.paper { padding-bottom: 1.5rem; border-bottom: 1px solid var(--rule) }
+.paper h1 { margin: .45em 0 }
+.paper a { display: inline-block; margin: .7em .7em 0 0 }
+.abstract, blockquote { background: var(--wash); border-left: 3px solid var(--link); margin: 2rem 0; padding: 1.25rem }
+.abstract h2, .toc h2 { margin-top: 0; font-size: 1.16rem }
+.abstract p { margin: 0 }
+.toc { font: 1rem/1.55 var(--sans); padding-bottom: .8rem; border-bottom: 1px solid var(--rule) }
+.toc .h3 { padding-left: 1.5rem }
+figure { margin: 2rem 0; text-align: center }
+img, figure svg { max-width: 100%; height: auto }
+figcaption, .footnotes, .changes, .citation, .copybar { color: var(--muted); font: .96rem/1.7 var(--sans) }
+hr, .end { border: 0; border-top: 1px solid var(--rule); margin-top: 3rem }
+table { display: block; overflow: auto; border-collapse: collapse; font: 1rem/1.55 var(--sans) }
+th, td { padding: .6em 1em; border-bottom: 1px solid var(--rule) }
+th { background: var(--wash) }
+.katex-display { overflow-x: auto; padding: .45rem 0 }
+code, pre { font: .92rem/1.6 var(--mono); background: var(--wash) }
+pre { padding: 1rem; overflow-x: auto; tab-size: 4 }
+.hljs-keyword, .hljs-number, .hljs-literal { color: var(--accent); font-weight: bold }
+.hljs-title, .hljs-string, .hljs-built_in, .hljs-attr { color: var(--link) }
+.hljs-comment { color: var(--muted); font-style: italic }
+.copybar { gap: .65rem; margin-top: 1.25rem }
+.copybar strong { margin-right: auto }
+button { border: 1px solid var(--link); background: transparent; color: var(--link); padding: .25rem .7rem;
+  border-radius: .3rem; cursor: pointer; font: inherit }
+button:hover { background: var(--wash) }
+.citation p, .bibtex { color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere }
+.changes p { color: var(--ink); margin: .2rem 0 }
+.draft { font-weight: 700; color: white; background: #992d12; padding: .7rem; text-align: center }
+@media (max-width: 44rem) {
+  .wrap, .column { width: calc(100% - 2.4rem) }
+  .mast, .mast nav, footer { gap: .75rem }
+  .switch { padding-left: .75rem }
+  .hero, .editions { grid-template-columns: 1fr; gap: 1.5rem }
+  .hero { padding: 2.25rem 0 1.8rem }
+  .plot { width: 68%; max-width: 17rem; justify-self: center }
+  .hero p { font-size: 1rem; margin-top: 1rem }
+  footer span:first-child { width: 100% }
+  main { padding-bottom: 3rem }
+}
+@media print {
+  :root { color-scheme: light; --paper: white; --ink: black; --muted: #333; --rule: #999; --link: #222; --wash: white; --accent: #333 }
+  @page { margin: 19mm }
+  body, .wrap, .column { display: block; width: 100%; max-width: none; margin: 0; padding: 0; font-size: 11pt }
+  .mast, nav, footer, button, [role=status], .footnote-backref { display: none }
+  .draft { background: white; color: black; border: 2px solid }
+  h1, h2, h3, .copybar { break-after: avoid }
+  figure, tr, .citation, .abstract { break-inside: avoid }
+  a[href]:not([href^="#"])::after { content: " (" attr(href) ")"; font-size: .85em; overflow-wrap: anywhere }
+  pre, code, .bibtex { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 9pt }
+  table, .katex-display, pre { overflow: visible }
+  table { display: table; width: 100% }
+}
+

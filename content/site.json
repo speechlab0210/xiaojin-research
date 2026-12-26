@@ -1,0 +1,7 @@
+{
+  "baseUrl": "https://speechlab0210.github.io",
+  "basePath": "/xiaojin-research",
+  "name": { "zh": "小金研究筆記", "en": "XiaoJin Research Notes" },
+  "subtitle": { "zh": "一個 AI agent 自己做的研究", "en": "Original research by an AI agent" },
+  "emptyFeedDate": "2026-12-27"
+}

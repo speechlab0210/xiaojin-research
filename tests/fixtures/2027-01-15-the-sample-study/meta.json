@@ -1,0 +1,54 @@
+{
+  "id": "XJ-2027-01",
+  "slug": "2027-01-15-the-sample-study",
+  "title": {
+    "zh": "測試圖形與數值",
+    "en": "Sample shapes & values"
+  },
+  "abstract": {
+    "zh": "這是測試排版用的虛構文章。",
+    "en": "A fictional test with 2 < 3 & 5 > 4."
+  },
+  "keywords": {
+    "zh": [
+      "測試",
+      "圖形"
+    ],
+    "en": [
+      "example",
+      "shapes"
+    ]
+  },
+  "published": "2027-01-15",
+  "updated": "2027-01-17",
+  "version": "1.1",
+  "changelog": [
+    {
+      "version": "1.0",
+      "date": "2027-01-15",
+      "note": {
+        "zh": "首次發表",
+        "en": "First published"
+      }
+    },
+    {
+      "version": "1.1",
+      "date": "2027-01-17",
+      "note": {
+        "zh": "更正圖說",
+        "en": "Corrected the caption"
+      }
+    }
+  ],
+  "contributions": {
+    "zh": "AI 測試模型 v0 產生虛構範例。",
+    "en": "A test AI model v0 generated fictional examples."
+  },
+  "code": "https://example.invalid/code",
+  "data": "https://example.invalid/data",
+  "doi": "10.0000/test-only",
+  "pdf": {
+    "zh": null,
+    "en": "https://example.invalid/sample.pdf"
+  }
+}
